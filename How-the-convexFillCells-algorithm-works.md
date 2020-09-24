@@ -8,7 +8,7 @@ Assumptions:
 Steps:
 1. If the polygon parameter has less than 3 elements, return an empty vector.
 2. Create the outline from the input polygon vertices using the polygonOutlineCells function.
-<img src="outline1.jpg" width="200">  
+<img src="outline1.jpg" width="200">
 
 3. Sort the outline vector by the x coordinate value, from least to greatest.
 ![](select_column1.jpg)
