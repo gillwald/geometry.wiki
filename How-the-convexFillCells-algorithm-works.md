@@ -8,7 +8,7 @@ Assumptions:
 Steps:
 1. If the polygon parameter has less than 3 elements, return an empty vector.
 2. Create the outline from the input polygon vertices using the polygonOutlineCells function.
-![](outline1.jpg)
+<img src="outline1.jpg" width="48">
 3. Sort the outline vector by the x coordinate value, from least to greatest.
 ![](select_column1.jpg)
 4. Start from the beginning of the outline vector, for every x value, find the Cell with biggest and smallest y value
